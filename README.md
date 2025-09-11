@@ -49,7 +49,7 @@ cd minishell; make
 ### The Grammar
 > This grammar formally describes the language's syntax.
 > - Left side: Productions, used to represent symbols or in our case AST nodes.
-> - Right side: Requirements for the production (these may be tokens ore other productions).
+> - Right side: Requirements for the production (these may be tokens or other productions).
 ```
 program -> list  
 list -> list AND list  
